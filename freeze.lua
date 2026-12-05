@@ -25,12 +25,10 @@ end
 
 if freeze then
 	local fh = filehelpers.new()
-	local sf = "/tmp/screenfreeze.png"
 	if fh:exist(ss, "f") then
 		n:PaintBox(-1, -1, -1, -1, COL.WHITE)
 		-- DisplayImage scales the picture to the size it is given.
 		n:DisplayImage(ss, 0, 0, SCREEN.X_RES, SCREEN.Y_RES)
-		fh:cp(ss, sf, "a")
 		os.remove(ss)
 		local msg, data = nil, nil
 		repeat
