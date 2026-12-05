@@ -25,6 +25,7 @@ German as "Bild einfrieren".
 - `plugin/freeze.lua` – the plugin
 - `plugin/freeze.cfg` – the plugin descriptor
 - `plugin/freeze.png` – the hint icon the descriptor names
+- `plugin/freeze/VERSION` – the version, the only place it is kept
 - `doc/README.de.md` – the German documentation
 - `LICENSE` – the WTFPL, version 2
 
@@ -37,7 +38,8 @@ By hand:
 make install DESTDIR=$PWD/dist
 ```
 
-This installs `freeze.lua`, `freeze.cfg` and `freeze.png` into
+This installs `freeze.lua`, `freeze.cfg`, `freeze.png` and the directory
+`freeze/` with `VERSION` into
 `dist/usr/share/tuxbox/neutrino/luaplugins/` and links them from
 `dist/usr/share/tuxbox/neutrino/plugins/`. `PREFIX`, `PLUGIN_SUBDIR` and
 `LUAPLUGIN_SUBDIR` set other paths; when both subdirectories are the

@@ -26,6 +26,7 @@ einfrieren“, in den anderen Sprachen als „Freeze Screen“.
 - `plugin/freeze.lua` – das Plugin
 - `plugin/freeze.cfg` – die Plugin-Beschreibung
 - `plugin/freeze.png` – das Hinweis-Icon, das die Beschreibung nennt
+- `plugin/freeze/VERSION` – die Version; sie steht nur hier
 - `doc/README.en.md` – die englische Dokumentation
 - `LICENSE` – die WTFPL, Version 2
 
@@ -38,7 +39,8 @@ Von Hand:
 make install DESTDIR=$PWD/dist
 ```
 
-Das legt `freeze.lua`, `freeze.cfg` und `freeze.png` nach
+Das legt `freeze.lua`, `freeze.cfg`, `freeze.png` und den Ordner `freeze/`
+mit der Datei `VERSION` nach
 `dist/usr/share/tuxbox/neutrino/luaplugins/` und verlinkt sie aus
 `dist/usr/share/tuxbox/neutrino/plugins/`. `PREFIX`, `PLUGIN_SUBDIR` und
 `LUAPLUGIN_SUBDIR` setzen andere Pfade; sind beide Unterordner gleich,
