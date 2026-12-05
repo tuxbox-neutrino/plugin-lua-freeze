@@ -8,19 +8,23 @@
 ]]
 
 local n = neutrino()
+local ss = "/tmp/freeze.png"
 
 -- video:Screenshot() exists since Lua API 1.92 and only where Neutrino is
 -- built with screenshot support; without it there is nothing to freeze.
 local freeze = false
 local v = video.new()
 if v and v.Screenshot then
-	v:Screenshot{}
+	-- Screenshot{name = "freeze"} writes /tmp/freeze.png and returns
+	-- nothing. A file left from an earlier run would stand in for a
+	-- capture that failed, so it is removed first.
+	os.remove(ss)
+	v:Screenshot{name = "freeze"}
 	freeze = true
 end
 
 if freeze then
 	local fh = filehelpers.new()
-	local ss = "/tmp/screenshot.png"
 	local sf = "/tmp/screenfreeze.png"
 	if fh:exist(ss, "f") then
 		n:PaintBox(-1, -1, -1, -1, COL.WHITE)
