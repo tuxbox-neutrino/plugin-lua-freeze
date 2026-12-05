@@ -33,7 +33,12 @@ if freeze then
 		local msg, data = nil, nil
 		repeat
 			msg, data = n:GetInput(500)
-		until msg == RC.ok or msg == RC.home or msg == RC.setup
+		until msg == RC.ok or msg == RC.home or msg == RC.setup or msg == RC.standby
 		n:PaintBox(-1, -1, -1, -1, COL.BACKGROUND)
+		-- GetInput passes only messages other than keys on to Neutrino, so
+		-- the standby key is answered here, once the screen is cleared.
+		if msg == RC.standby then
+			misc.new():postMsg(POSTMSG.STANDBY_ON)
+		end
 	end
 end
