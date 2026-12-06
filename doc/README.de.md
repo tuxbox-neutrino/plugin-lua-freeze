@@ -160,6 +160,14 @@ Die Images bauen das Paket mit dem Rezept `freeze_git.bb` in
 
 ## Autoren und Lizenz
 
-Jacek Jendrzej (satbaby) und Sven Hoefer (vanhofen). Das Plugin steht
-unter der WTFPL, Version 2; siehe `LICENSE` und den Kopf von
-`plugin/freeze.lua`.
+Jacek Jendrzej (satbaby) und Sven Hoefer (vanhofen). Der Kopf von
+`plugin/freeze.lua` trägt ihre Zeilen:
+
+```
+Copyright (C) 2021 Jacek Jendrzej 'satbaby'
+Copyright (C) 2021 Sven Hoefer 'vanhofen'
+
+License: WTFPLv2
+```
+
+Das Plugin steht unter der WTFPL, Version 2; siehe `LICENSE`.
